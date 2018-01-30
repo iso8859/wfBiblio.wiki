@@ -1,4 +1,5 @@
 # Projet de création d'une association pour aider les autres associations au niveau informatique.
+Version 1.0 du 30/01/2018
 
 ## Aide
 * Au choix des solutions et stratégies de communication (Mail, Facebook, Slack, autres...)
@@ -17,3 +18,4 @@
 
 ### Mini bio de l'auteur
 Tombé dans l'associatif par hasard, bénévoles dans des centres sociaux, réseau de bibliothèque BAVAR, repair café.
+Pour en discuter : 0623838798 ou remi@xtware.com
