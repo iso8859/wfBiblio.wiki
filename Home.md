@@ -16,7 +16,7 @@ Version 1.0 du 30/01/2018
 * Aide à l'installation et au paramétrage du matériel
 * Aide à la gestion de serveurs dédiés
 
-### Mini bio de l'auteur
+### Mini bio
 Tombé dans l'associatif par hasard, bénévoles dans des centres sociaux, réseau de bibliothèque BAVAR, repair café.
 Sérial entrepreneur (depuis 2001) et sérial développeur (depuis 1981)
 Pour en discuter : Rémi THOMAS au 0623838798 ou remi@xtware.com
