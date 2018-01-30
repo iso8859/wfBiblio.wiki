@@ -1,4 +1,4 @@
-# Association d'aide au numérique pour les autres associations #Projet 
+# Association d'aide au numérique pour les autres associations #projet 
 Version 1.0 du 30/01/2018
 
 ### Mettez un zeste de réalité terrain dans vos études
@@ -20,8 +20,8 @@ Version 1.0 du 30/01/2018
 
 ## Expérience
 * Réalité du terrain
-* Confrontation avec de non informaticiens
-* Budget limité
+* Confrontation avec de non informaticiens au budget limité
+* 1H par mois ou plus
 
 ### Mini bio
 Tombé dans l'associatif par hasard, bénévoles dans des centres sociaux, réseau de bibliothèque BAVAR, repair café.
