@@ -1,4 +1,4 @@
-# Projet de création d'une association d'aide au numérique des autres associations de Villeneuve d'Ascq
+# #Projet Association d'aide au numérique des autres associations de Villeneuve d'Ascq
 Version 1.0 du 30/01/2018
 
 ### Mettez un zeste de réalité terrain dans vos études
