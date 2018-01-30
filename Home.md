@@ -4,8 +4,8 @@ Version 1.0 du 30/01/2018
 ## Aide
 * Au choix des solutions et stratégies de communication (Mail, Facebook, Slack, autres...)
 * Au choix des logiciels spécifiques
-* Au choix de matériel (PC, voip, FAI)
-* Formation et aide, lutte contre la fracture numérique
+* Au choix de matériel (PC, voip, FAI) et architectures (mise en réseau, sauvegarde)
+* Formation, aide, interventions ponctuelles (lutte contre la fracture numérique)
 
 ## Développement
 * Création de logiciels spécifiques petit ou grand
