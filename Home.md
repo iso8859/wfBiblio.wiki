@@ -1,9 +1,9 @@
-#Projet de création d'association pour aider les associations au niveau informatique.
+# Projet de création d'association pour aider les associations au niveau informatique.
 
-##Aide
+## Aide
 
-##Développement
+## Développement
 
-##Maintenance
+## Maintenance
 
-###Mini bio de l'auteur
+### Mini bio de l'auteur
